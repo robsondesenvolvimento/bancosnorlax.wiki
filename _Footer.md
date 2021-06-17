@@ -1,1 +1,0 @@
-![Diagrama](https://github.com/robsondesenvolvimento/bancosnorlax/blob/master/Documents/Diagrama%20Arquitetura%20Software.jpg)
